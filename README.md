@@ -1,10 +1,12 @@
 # Fresh Quiz — Angular + Spring Boot
 
+**Project type:** Academic project · Web Systems Programming
+
 A real-time multiplayer quiz about web fundamentals: create a room, share its
 code, and compete with friends through timed questions and a live leaderboard.
 
-**Status:** Playable learning project · Angular/Spring Boot rewrite of
-[freshQuiz](https://github.com/ErickHTF/freshQuiz).
+This Angular and Spring Boot version and the original
+[freshQuiz](https://github.com/ErickHTF/freshQuiz) were built for Web Systems Programming.
 
 [![CI](https://github.com/ErickHTF/angular-spring-quiz/actions/workflows/ci.yml/badge.svg)](https://github.com/ErickHTF/angular-spring-quiz/actions/workflows/ci.yml)
 ![Angular](https://img.shields.io/badge/Angular-22-DD0031?logo=angular&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4-6DB33F?logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white)
